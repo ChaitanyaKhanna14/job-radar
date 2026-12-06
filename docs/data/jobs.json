@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-05T16:12+05:30",
- "count": 101,
- "new_today": 6,
+ "updated_at": "2026-12-06T15:52+05:30",
+ "count": 99,
+ "new_today": 1,
  "sources": {
   "Adobe": "error: HTTPError: HTTP Error 429: Too Many Requests",
   "Adyen": 0,
@@ -15,8 +15,8 @@
   "Atlan": 0,
   "Atlassian": 0,
   "Autodesk": "error: HTTPError: HTTP Error 429: Too Many Requests",
-  "Barclays": 0,
-  "BlackRock": "error: HTTPError: HTTP Error 429: Too Many Requests",
+  "Barclays": "error: HTTPError: HTTP Error 429: Too Many Requests",
+  "BlackRock": 1,
   "Bureau": 0,
   "ByteDance": 0,
   "CARS24": 0,
@@ -103,7 +103,7 @@
   "Twilio": 0,
   "UiPath": 0,
   "Unacademy": 0,
-  "Unstop (platform)": 44,
+  "Unstop (platform)": 43,
   "Vercel": 0,
   "Weekday": 5,
   "Wise": 0,
@@ -115,6 +115,21 @@
   "slice": 0
  },
  "jobs": [
+  {
+   "id": "89cdc6af6e34",
+   "company": "XShare",
+   "title": "Product Development Internship",
+   "location": "India",
+   "type": "Internship",
+   "category": "Product",
+   "salary": "₹45,000/month",
+   "posted": null,
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/product-development-internship-xshare-1845019",
+   "apply_url": "https://unstop.com/internships/product-development-internship-xshare-1845019",
+   "description": "XShare is hiring for Product Development Intern\n\nAbout the Company\n\nXShare is seeking curious, product-minded interns who are excited to turn ideas into useful digital experiences. This remote internship offers students an opportunity to learn through practical product development work, thoughtful problem solving, and collaboration with a team focused on building and improving products.\n\nResponsibilities\n\n• Contribute to product development tasks from early problem exploration through implementation and iteration.\n\n• Break down user or business problems and help develop clear, practical solutions.\n\n• Work with teammates to refine product ideas, communicate progress, and incorporate feedback.\n\n• Explore existing product experiences, identify opportunities for improvement, and share reasoned recommendations.\n\n• Document work clearly and present completed projects or relevant portfolio work where appropriate.\n\nRequirements\n\n• Currently pursuing or graduating in 2027 or 2028 from BCA, MCA, B.Tech, or M.Tech.\n\n• Enjoys building products, learning new approaches, and solving problems with care.\n\n• Can communicate ideas and collaborate effectively in a remote work environment.\n\n• Applicants are encouraged to submit a résumé and may include a link to a project they are proud of.\n\n• No prior full-time work experience is required.\n\nThis is a six-month remote internship with a monthly stipend of ₹45,000.",
+   "first_seen": "2026-12-06"
+  },
   {
    "id": "8331e1bee4f4",
    "company": "Innovation Hacks",
@@ -188,21 +203,6 @@
    "url": "https://unstop.com/jobs/engineer-trainee-electronics-bharat-heavy-electrical-limited-1829904",
    "apply_url": "https://unstop.com/jobs/engineer-trainee-electronics-bharat-heavy-electrical-limited-1829904",
    "description": "Bharat Heavy Electricals Limited (BHEL) is hiring for the role of Engineer Trainee – Electronics!\n\nRequirements:\n\n• Full-Time Engineering/Technology Degree or Eligible Integrated/Dual Degree in Electronics or Accepted Equivalent Branch.\n\n• \n\nInstrumentation\n\n• \n\nApplied Electronics\n\n• \n\nPower Electronics\n\n• \n\nElectrical & Electronics\n\n• \n\nIndustrial Electronics\n\n• \n\nMechatronics\n\n• \n\nControl & Instrumentation\n\n• \n\nElectronics & Others (Any allied branch with Electronics as primary subject)\n\n• \n\n27 Years (Candidates born before 01/11/1999 are not eligible to apply).\n\n• \n\n29 Years for candidates having two years’ full time Post Graduation in Engineering or Business Administration/Management.",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "fdf9930e2df3",
-   "company": "Oxyzen",
-   "title": "Strategic Expansion Associate",
-   "location": "India",
-   "type": "Internship",
-   "category": "Business",
-   "salary": "₹30,000/month",
-   "posted": null,
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/campus-ambassador-internship-oxyzen-1843853",
-   "apply_url": "https://unstop.com/internships/campus-ambassador-internship-oxyzen-1843853",
-   "description": "Oxyzen | Strategic Expansion Associate\n\nDrive strategy. Build partnerships. Own growth.\n\nAbout Oxyzen\n\nCo-founded by alumni of Bain, Stanford, and Prosper AI (YC, a16z), Oxyzen is building next-generation AI training infrastructure for global AI companies and research labs.\n\nWe are selectively hiring ambitious students from India's leading universities to work directly with our founding team and spearhead Oxyzen's university and talent ecosystem expansion.\n\nResponsibilities\n\n• Expansion Strategy: Identify growth opportunities and develop market expansion strategies.\n\n• Strategic Partnerships: Build relationships with university bodies, student leaders, and institutional stakeholders.\n\n• Growth: Experiment with acquisition channels and develop scalable growth models.\n\n• Leadership & Operations: Build and manage high-performing talent communities.\n\n• Strategic Initiatives: Work directly with the founders to solve business challenges and drive execution.\n\nRequirements\n\n• Currently enrolled at a leading university in India.\n\n• Strong analytical, strategic thinking, and communication skills.\n\n• Entrepreneurial mindset with a strong sense of ownership.\n\n• Prior leadership or student organization experience preferred.\n\n• Interest in consulting, business strategy, AI, or entrepreneurship.\n\nWhy Join Oxyzen?\n\n• Work directly with a founding team from Bain & Stanford.\n\n• Own strategic initiatives with measurable business impact.\n\n• Gain first-hand exposure to the global AI startup ecosystem.\n\n• Build practical skills in strategy, growth, negotiation, and leadership.\n\nInternship Details\n\n• Stipend: ₹15,000–₹30,000 per month\n\n• Duration: 2 months\n\n• Work Mode: Remote, flexible, and part-time",
    "first_seen": "2026-12-05"
   },
   {
@@ -791,21 +791,6 @@
    "first_seen": "2026-11-26"
   },
   {
-   "id": "bc90dcba5ac9",
-   "company": "Citadex",
-   "title": "Media Research Associate",
-   "location": "Bangalore Urban, Hyderabad, Kolkata, Mumbai, Pune",
-   "type": "Full-time",
-   "category": "Analyst",
-   "salary": "₹8.6 LPA",
-   "posted": null,
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/media-research-associate-citadex-1828345",
-   "apply_url": "https://unstop.com/jobs/media-research-associate-citadex-1828345",
-   "description": "Requirements:\n\n• B.A. in Journalism & Mass Communication.\n\n• Good communication, research, and analytical skills.\n\nResponsibilities of the Candidate:\n\n• Collect, verify, and organize media-related information.\n\n• Prepare research reports and maintain accurate records.\n\n• Conduct media research and gather information from various sources.\n\n• Analyze media trends, news, and digital content.",
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "c37e20583b8a",
    "company": "Lucy Electric",
    "title": "Graduate Engineer Trainee",
@@ -939,21 +924,6 @@
    "apply_url": "https://unstop.com/internships/business-development-internship-urbanscholar-private-limited-1826208",
    "description": "Urbanscholar Private Limited is hiring for Business Development Intern!\n\nAbout the Company\n\nUrbanscholar Private Limited operates in the education technology space, combining sales-led growth with business analytics to support its business objectives. The company is seeking a Business Development Intern to contribute to outreach, relationship building and informed sales execution in the EdTech sector.\n\nResponsibilities\n\n• Identify and research prospective customers, partners and relevant market opportunities.\n\n• Support lead generation, outreach and follow-ups through appropriate communication channels.\n\n• Understand customer needs and explain relevant education technology offerings clearly and professionally.\n\n• Maintain accurate prospect and interaction records and coordinate next steps with the team.\n\n• Assist with sales and business analytics by organizing data, tracking key activity metrics and sharing useful observations.\n\n• Contribute to ongoing business development initiatives and collaborate with colleagues to improve outreach effectiveness.\n\nRequirements\n\n• No prior experience requirement was specified; candidates should bring a strong interest in business development, sales and the education technology industry.\n\n• Clear communication, research, organization and relationship-building skills are valuable.\n\n• Comfort working with information and drawing basic insights to support business decisions is preferred.\n\n• This is an in-office internship based in Bangalore, with a monthly stipend range of ₹18,000 to ₹33,000 for a duration of 6 months.\n\n• A pre-placement opportunity is offered, subject to the organization's applicable evaluation and selection process.",
    "first_seen": "2026-11-24"
-  },
-  {
-   "id": "9d94d42d30d9",
-   "company": "Oak North",
-   "title": "Intern - Gen AI",
-   "location": "Gurgaon",
-   "type": "Internship",
-   "category": "Engineering",
-   "salary": "₹35,000/month",
-   "posted": null,
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/intern-gen-ai-oak-north-1822668",
-   "apply_url": "https://unstop.com/internships/intern-gen-ai-oak-north-1822668",
-   "description": "Oak North is hiring for the role of Intern - Gen AI!\n\nResponsibilities of the intern :\n\n• Audit existing Excel-based workflows across the team and identify where automation, AI tools, or improved interfaces would meaningfully reduce manual effort — then design and build those solutions.\n\n• Build and maintain functional tools, dashboards and trackers using Python, VBA, and AI platforms (including Claude, ChatGPT and Notion) that the team can rely on day-to-day.\n\n• Conduct research on internal business questions and external topics — market, industry, or regulatory — and present findings in clear, actionable formats.\n\n• Work closely with team members to understand pain points, translate them into technical requirements, and deliver solutions iteratively with their input.\n\n• Document tools, monitor their usage, and track the time and effort they save — identifying issues early and improving based on real-world use.\n\nRequirements:\n\n• Strong proficiency in Excel and working knowledge of Python and/or VBA — you're comfortable building, not just using.\n\n• Hands-on experience with GenAI tools (Claude, ChatGPT or similar) and an intuition for where they add genuine value versus where they don't.\n\n• Strong written communication and research skills — you can synthesise complex information into something clear and useful.\n\n• A systems mindset: you notice when something is inefficient, think through how to fix it structurally, and follow through independently.",
-   "first_seen": "2026-11-23"
   },
   {
    "id": "2c05d0d59df8",
