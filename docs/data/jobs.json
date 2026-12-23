@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T14:22+05:30",
+ "updated_at": "2026-12-23T14:16+05:30",
  "count": 57,
  "new_today": 0,
  "sources": {
@@ -14,8 +14,8 @@
   "Anthropic": 0,
   "Atlan": 0,
   "Atlassian": 0,
-  "Autodesk": "error: HTTPError: HTTP Error 429: Too Many Requests",
-  "Barclays": "error: HTTPError: HTTP Error 429: Too Many Requests",
+  "Autodesk": 0,
+  "Barclays": 0,
   "BlackRock": "error: HTTPError: HTTP Error 429: Too Many Requests",
   "Bureau": 0,
   "ByteDance": 0,
@@ -37,7 +37,7 @@
   "Deutsche Bank": "error: HTTPError: HTTP Error 429: Too Many Requests",
   "Druva": 0,
   "Elastic": 0,
-  "FamPay": 2,
+  "FamPay": 1,
   "Figma": 0,
   "Freshworks": 0,
   "GitLab": 0,
@@ -67,7 +67,7 @@
   "MongoDB": 0,
   "Morgan Stanley": "error: HTTPError: HTTP Error 429: Too Many Requests",
   "NVIDIA": "error: HTTPError: HTTP Error 429: Too Many Requests",
-  "Nasdaq": "error: HTTPError: HTTP Error 429: Too Many Requests",
+  "Nasdaq": 0,
   "Navi": 0,
   "New Relic": 0,
   "Nium": 0,
@@ -108,7 +108,7 @@
   "Weekday": 5,
   "Wise": 0,
   "Workato": 0,
-  "Workday": "error: HTTPError: HTTP Error 429: Too Many Requests",
+  "Workday": 0,
   "Zeta": 0,
   "Zscaler": 0,
   "ixigo": 0,
@@ -932,7 +932,8 @@
    "url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
    "apply_url": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24/apply",
    "description": "About Fam (previously FamPay)\n \nFam is India's first payments app for everyone above 11. FamApp helps make online and offline payments through UPI and FamCard. We are on a mission to raise a new, financially aware generation, and drive 250 million+ youngest users in India to kickstart their financial journey super early in their life.\n \nFounded in 2019 by IIT Roorkee alumni, Fam is backed by some of the most respected investors around the world like Elevation Capital, Y-Combinator, Peak XV (Sequoia Capital) India, Venture Highway, Global Founder’s Capital and the likes of Kunal Shah, Amrish Rao as angel investors.\n \nAbout the Role\n \nWe are looking for a Security Enthusiast who thinks like a hacker but works for the good guys. You shouldn't just find bugs; you should be obsessed with understanding why they exist and how to fix them for good.\n \nAs an Application Security Engineer Intern, you will be the first line of defense for the Fam. You will break things before the bad guys do, automate security checks, and work side-by-side with our engineering team to build a fortress around our users' hard-earned money.\n \nIf you get a rush from finding an RCE, live on r/netsec, or spend your weekends capturing flags or bounties, this role is for you.\n \nNote: This is an onsite internship at Fam HQ, Bangalore.\n \nCurious to know about FamPay's tech stack? Click here to know what makes and keeps Fam running!\n\nOn the Job \n• Break the App: Perform vulnerability assessments and penetration testing (VAPT) on our Web Applications, Android/iOS Apps, and APIs.\n\n• Automate Defense: Help integrate security tools (SAST/DAST) into our CI/CD pipelines. We believe security should move as fast as our code.\n\n• Code Review: Review source code for security flaws (like SQLi, XSS, IDOR) and help developers write secure code from day one.\n\n• Bug Triage: Analyze incoming bug reports from our Bug Bounty programs, validate them, and prioritize fixes.\n\n• Threat Modeling: Work with product and engineering teams during the design phase to identify potential security risks before a single line of code is written.\n\n• Learn & Evolve: Stay updated with the latest CVEs, zero-days, and security trends.\nWho you are\n• The Hacker Mindset: You have a deep understanding of the OWASP Top 10 (Web & Mobile) and know how to exploit and patch them.\n\n• Tool Wizardry: Hands-on experience with tools like Burp Suite, Metasploit, Nmap, Postman, or similar open-source security tools.\n\n• Coding Chops: You can read code (Python, Go, Java, or JavaScript) and write scripts to automate attacks or defenses.\n\n• Curiosity: You are a student of the game. You actively participate in CTFs, Bug Bounties, or have a rank on platforms like HackTheBox/TryHackMe.\n\n• Communication: You can explain a complex vulnerability to a developer without sounding like a robot.\nBonus Points\n• Experience with Cloud Security (AWS/GCP).\n\n• A Hall of Fame mention in any major tech company's Bug Bounty program.\n\n• Open source security contributions.\nWhy Join Us?\n• Impact: You’ll be protecting the financial data of millions of teenagers. The bugs you find and fix will have a direct, real-world impact.\n\n• Mentorship: Work directly with founding members and senior engineers who have built systems at scale.\n\n• Perks: Competitive stipend, Certificate and Letter of Recommendation, Friendly leave policy, and cool Fam merchandise!\n\nReady to be part of the Fam? Apply Now and complete this challenge - https://ctf.fampay.co/",
-   "first_seen": "2026-10-21"
+   "first_seen": "2026-10-21",
+   "closed": true
   },
   {
    "id": "a6ad42af7af1",
