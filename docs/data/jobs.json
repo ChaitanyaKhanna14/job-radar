@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-24T14:21+05:30",
- "count": 59,
- "new_today": 4,
+ "updated_at": "2026-12-25T14:29+05:30",
+ "count": 60,
+ "new_today": 1,
  "sources": {
   "Adobe": 0,
   "Adyen": 0,
@@ -15,7 +15,7 @@
   "Atlan": 0,
   "Atlassian": 0,
   "Autodesk": "error: HTTPError: HTTP Error 429: Too Many Requests",
-  "Barclays": 0,
+  "Barclays": "error: HTTPError: HTTP Error 429: Too Many Requests",
   "BlackRock": "error: HTTPError: HTTP Error 429: Too Many Requests",
   "Bureau": 0,
   "ByteDance": 0,
@@ -76,7 +76,7 @@
   "Okta": 0,
   "OpenAI": 0,
   "Oracle": 0,
-  "PayPal": 3,
+  "PayPal": 4,
   "Paytm": 2,
   "Pocket FM": 0,
   "Pure Storage": 0,
@@ -115,6 +115,21 @@
   "slice": 0
  },
  "jobs": [
+  {
+   "id": "bd4707d256df",
+   "company": "PayPal",
+   "title": "Data Science Intern",
+   "location": "Chennai, Tamil Nadu, India",
+   "type": "Internship",
+   "category": "Analyst",
+   "salary": null,
+   "posted": "2026-12-15",
+   "source": "Workday",
+   "url": "https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
+   "apply_url": "https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
+   "description": "The Company\n\nPayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy. \n\nWe operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.\n\nWe offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade. \n\nOur beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities.\n\nJob Summary:\nWhat you need to know about the role:\nAt PayPal (NASDAQ: PYPL), we believe that every person has the right to participate fully in the global economy. Our mission is to democratize financial services to ensure that everyone, regardless of background or economic standing, has access to affordable, convenient, and secure products and services to take control of their financial lives. \n\nMeet our team \nWe are transforming and building a world class Marketing organization. Our team helps power PayPal and Venmo’s high growth Marketing organization by delivering actionable insights and business intelligence at scale.\n\nJob Description:\n\nYour way to impact \n\nYou will have exposure and visibility to PayPal Marketing, Product, Finance & Sales Insights teams, as you work with them to create a holistic solution to Marketing problems. We are a team of entrepreneurial, enthusiastic, and client-focused members. If you are a fast learner, are willing to learn and grow, have a can-do attitude, and want to solve problems in the most pragmatic way, we would like to talk with you. \n\nAdditional Responsibilities & Preferred Qualifications:\n\nYour day to day\n\n• Supervise the development of statistically correct test designs to ensure that the output is correct and delivers the insights that are needed\n\n• Participate and collaborate with cross functional teams in the organization to understand the business requirements and to deliver analytical solutions that can scale.\n\n• Perform deep dive analyses on key business trends from different perspectives and package the insights into easily consumable presentations and documents \n\n• Provide thought leadership within the marketing analytics community \n\n• Strong problem-solving skills as this is an individual contributor role. \n\n• Partner with marketing and analytics teams to understand business requirements, analyze performance and provide actionable insights \n\n• Extract insight from data, identify relevant trends and provides well-developed proactive recommendations to enhance and exceed our marketing goals and objectives. \n\n• Own production, development and maintenance of reports, tableau dashboards, data cubes and ongoing analyses to meet SLAs.  \n\n• Continuously think how to improve the analytics infrastructure for the team and automate processes \n\n• Automation & streamlining of existing processes and provide innovative solutions to the business \n\n• Work and establish good working relationships with marketing and analytics teams to leverage existing infra for the team and continuously engage with these teams for idea cross pollination\n\nWhat do you need to bring- \n\n• Excellent knowledge of SQL. Knowledge of either Python or R.\n\n• MS/PhD Degree in Statistics, Mathematics, Applied Mathematics, Computer Science, Operations Research, Engineering, Economics \n\n• Excellent knowledge in Statistics, Experimentation, Test Design Setup, Measurement and A/B Testing.\n\n• 3 to 4 years analytics/Internship experience is a plus. \n\n• Exceptional problem-solving skills, with strong ability to drive towards action and impact \n\n• Experience in managing analytics projects from inception to delivery, including developing structured solutions. \n\n• Experience with visualizations, Tableau dashboards, and reports.  \n\n• Experience with data modelling, machine learning algorithms, and data science techniques is a plus. \n\n• Excellent verbal, written and interpersonal communication skills.  \n\n• Background in marketing is a plus. \n\n• This is a University position (Intern) , graduating in 2028 or 2029. \n\nSubsidiary:\nPayPal\n\nTravel Percent:\n0\n\nPayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we",
+   "first_seen": "2026-12-25"
+  },
   {
    "id": "cbc226ce957f",
    "company": "Rubrik",
