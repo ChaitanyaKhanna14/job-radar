@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T14:55+05:30",
+ "updated_at": "2027-01-01T15:15+05:30",
  "count": 61,
- "new_today": 2,
+ "new_today": 0,
  "sources": {
   "Adobe": "error: HTTPError: HTTP Error 429: Too Many Requests",
   "Adyen": 0,
@@ -15,7 +15,7 @@
   "Atlan": 0,
   "Atlassian": 0,
   "Autodesk": "error: HTTPError: HTTP Error 429: Too Many Requests",
-  "Barclays": 0,
+  "Barclays": "error: HTTPError: HTTP Error 429: Too Many Requests",
   "BlackRock": "error: HTTPError: HTTP Error 429: Too Many Requests",
   "Bureau": 0,
   "ByteDance": 0,
@@ -95,7 +95,7 @@
   "Swiggy": 0,
   "Target": "error: HTTPError: HTTP Error 429: Too Many Requests",
   "Tekion": 0,
-  "Thomson Reuters": "error: HTTPError: HTTP Error 429: Too Many Requests",
+  "Thomson Reuters": 0,
   "Thoughtworks": "error: HTTPError: HTTP Error 404: Not Found",
   "Toast": 0,
   "Tower Research Capital": 0,
